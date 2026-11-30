@@ -46,7 +46,7 @@ fetchInput year day = do
     case code of
         200 -> return body
         400 -> do
-            hPutStrLn stderr $ printf "[FetchInput] Server responded with 400 is your session cookie still valid? (%s)" $ trim body
+            hPutStrLn stderr $ printf "[FetchInput] Server responded with 400. Is your session cookie still valid? (%s)" $ trim body
             exitFailure
         _ -> do
             hPutStrLn stderr $ printf "[FetchInput] Code %d: %s" code body
@@ -69,7 +69,7 @@ autoAnswer year day part answer = do
                            putStrLn $ "\n[AutoAnswer] " <> unwords (words $ subRegex (mkRegex " *\\[[^]]+\\]") text "")
                            exitFailure
         400 -> do
-            hPutStrLn stderr $ printf "[AutoAnswer] Server responded with 400 is your session cookie still valid? (%s)" $ trim body
+            hPutStrLn stderr $ printf "[AutoAnswer] Server responded with 400. Is your session cookie still valid? (%s)" $ trim body
             exitFailure
         _ -> do
             hPutStrLn stderr $ printf "[AutoAnswer] Code %d: %s" code body
@@ -90,7 +90,7 @@ checkAnswer year day part answer = do
                            putStrLn "\n[CheckAnswer] Puzzle not solved yet."
                            exitFailure
         400 -> do
-            hPutStrLn stderr $ printf "[CheckAnswer] Server responded with 400 is your session cookie still valid? (%s)" $ trim body
+            hPutStrLn stderr $ printf "[CheckAnswer] Server responded with 400. Is your session cookie still valid? (%s)" $ trim body
             exitFailure
         _ -> do
             hPutStrLn stderr $ printf "[CheckAnswer] Code %d: %s" code body
