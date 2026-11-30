@@ -10,6 +10,7 @@ import qualified Years.Year2022 as Y22
 import qualified Years.Year2023 as Y23
 import qualified Years.Year2024 as Y24
 import qualified Years.Year2025 as Y25
+import qualified Years.Year2026 as Y26
 
 selectYear :: Int -> Int -> Int -> Solution
 selectYear year = case year of
@@ -22,4 +23,5 @@ selectYear year = case year of
     2023 -> Y23.selectDay
     2024 -> Y24.selectDay
     2025 -> Y25.selectDay
+    2026 -> Y26.selectDay
     _ -> const $ const $ const $ Error "Unknown year."

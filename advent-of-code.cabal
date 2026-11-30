@@ -243,7 +243,20 @@ executable advent-of-code
         Years.Year2025.Day09,
         Years.Year2025.Day10,
         Years.Year2025.Day11,
-        Years.Year2025.Day12
+        Years.Year2025.Day12,
+        Years.Year2026,
+        Years.Year2026.Day01,
+        Years.Year2026.Day02,
+        Years.Year2026.Day03,
+        Years.Year2026.Day04,
+        Years.Year2026.Day05,
+        Years.Year2026.Day06,
+        Years.Year2026.Day07,
+        Years.Year2026.Day08,
+        Years.Year2026.Day09,
+        Years.Year2026.Day10,
+        Years.Year2026.Day11,
+        Years.Year2026.Day12
 
     build-depends:
         base,
