@@ -278,6 +278,7 @@ executable advent-of-code
         http-types,
         monad-loops,
         process,
+        PSQueue,
         regex-compat,
         regex-pcre,
         regex-tdfa,
